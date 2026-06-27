@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+firebase-debug.log
+*.log
+service-account*.json
+*-service-account.json
+google-application-credentials.json

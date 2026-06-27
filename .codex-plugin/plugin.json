@@ -1,0 +1,30 @@
+{
+  "name": "firebase-console",
+  "version": "0.1.0",
+  "description": "Local Firebase MCP tools for deploying rules and inspecting Firestore.",
+  "author": {
+    "name": "Codex Firebase contributors",
+    "url": "https://github.com/coldrazer/Codex-Firebase"
+  },
+  "homepage": "https://github.com/coldrazer/Codex-Firebase",
+  "repository": "https://github.com/coldrazer/Codex-Firebase",
+  "license": "MIT",
+  "keywords": ["firebase", "firestore", "mcp", "codex"],
+  "interface": {
+    "displayName": "Firebase Console",
+    "shortDescription": "Deploy Firebase rules and inspect Firestore.",
+    "longDescription": "Firebase Console provides local MCP tools that use your authenticated Firebase CLI or Google credentials to deploy Firestore rules and inspect Firebase project data from Codex.",
+    "developerName": "Codex Firebase contributors",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/coldrazer/Codex-Firebase",
+    "privacyPolicyURL": "https://github.com/coldrazer/Codex-Firebase#security-notes",
+    "termsOfServiceURL": "https://github.com/coldrazer/Codex-Firebase#security-notes",
+    "defaultPrompt": [
+      "Deploy my Firestore rules.",
+      "List my Firebase projects.",
+      "Inspect a Firestore document."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

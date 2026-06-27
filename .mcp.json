@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "firebase-console": {
+      "command": "node",
+      "args": [
+        "./mcp/firebase-console-server.mjs"
+      ],
+      "env": {}
+    }
+  }
+}
